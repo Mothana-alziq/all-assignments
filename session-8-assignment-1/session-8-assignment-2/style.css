@@ -1,0 +1,38 @@
+body{
+font-family: Tahoma, sans-serif;
+background-color: #eff6ff;
+}
+
+body h1{
+    text-align: center;
+    color: #2563eb;
+}
+
+.container{
+border: 1px solid;
+border-radius: 8px;
+width: 900px;
+height: 250px;
+background-color: #e2e8f0;
+display: flex;
+justify-content: center;
+margin-inline: auto;  
+gap: 20px;
+
+
+}
+
+
+.item{
+
+border: 1px solid #cbd5e1;
+border-radius: 8px;
+background-color: #ffffff;
+margin: 20px;
+width: 180px;
+height: 130px;
+text-align: center;
+font-size: 15px;
+color: #183b42;
+
+}
